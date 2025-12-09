@@ -1,0 +1,5 @@
+{
+  "name": "PrivaPen",
+  "description": "A secure, client-side code snippet sharing application with password protection capabilities.",
+  "requestFramePermissions": []
+}
